@@ -15,7 +15,9 @@
     gap: 40px;
     align-items: center;
 
+    // Mobil rejimda defaultda yashirish
     @media (max-width: 990px) {
+      display: none; // ❌ defaultda yo'q
       position: absolute;
       top: 80px;
       right: 0;
@@ -26,13 +28,11 @@
       gap: 20px;
       border-radius: 8px;
       box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-      transform: translateX(120%);
-      transition: 0.3s ease;
     }
 
     &.active {
       @media (max-width: 990px) {
-        transform: translateX(0);
+        display: flex; // ✅ faqat isOpen bo'lganda chiqadi
       }
     }
   }
