@@ -1,0 +1,1 @@
+export const NAVBAROPTIONS = ["About","Services", "Project", "Blog", "Book a call"]
